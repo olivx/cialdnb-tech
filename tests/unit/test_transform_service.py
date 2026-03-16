@@ -6,7 +6,6 @@ from app.domain.services.transform_service import TransformService
 
 
 class TestTransformService:
-
     def test_convert_brl_to_base(self):
         service = TransformService()
         result = service.convert_to_base_currency(100.0, "BRL")

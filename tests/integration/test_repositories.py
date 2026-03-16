@@ -15,7 +15,6 @@ from app.domain.repositories.schema import t_ingest_results, t_transactions, t_u
 
 
 class TestTransactionRepository:
-
     def test_bulk_insert_transactions(self, db_session_factory, insert_test_users):
         repository = TransactionRepository(db_session_factory)
 
@@ -134,7 +133,6 @@ class TestTransactionRepository:
 
 
 class TestUserRepository:
-
     def test_bulk_insert_users(self, db_session_factory):
         repository = UserRepository(db_session_factory)
 
@@ -329,7 +327,6 @@ class TestUserRepository:
 
 
 class TestIngestResultRepository:
-
     def test_add_ingest_result(self, db_session_factory):
         repository = IngestResultRepository(db_session_factory)
 

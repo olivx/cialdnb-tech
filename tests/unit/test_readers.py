@@ -1,13 +1,13 @@
 """Tests for CSV and JSON readers"""
 
-import pytest
 import json
+
+import pytest
 
 from app.domain.services.readers import CSVReader, JSONReader
 
 
 class TestCSVReader:
-
     def test_read_csv_file(self, sample_csv_file):
         reader = CSVReader()
         chunks = list(reader.iter_chunks(sample_csv_file, chunk_size=10))
@@ -46,7 +46,6 @@ class TestCSVReader:
 
 
 class TestJSONReader:
-
     def test_read_json_file(self, sample_json_file):
         reader = JSONReader()
         chunks = list(reader.iter_chunks(sample_json_file, chunk_size=10))

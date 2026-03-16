@@ -73,7 +73,6 @@ def temp_input_dir_transactions_first():
 
 
 class TestIngestFilesJob:
-
     def test_execute_processes_users_before_transactions(self, db_session_factory, temp_input_dir):
         config = IngestConfig(input_dir=temp_input_dir)
         job = IngestFilesJob(db_session_factory, config)

@@ -3,13 +3,12 @@
 import json
 
 from app.domain.entities.schema import IngestTransaction, IngestUser
+from app.domain.repositories.ingest_repository import TransactionRepository, UserRepository
 from app.domain.services.ingest import IngestService
 from app.domain.services.readers import CSVReader, JSONReader
-from app.domain.repositories.ingest_repository import TransactionRepository
-from app.domain.repositories.ingest_repository import UserRepository
-  
-class TestIngestService:
 
+
+class TestIngestService:
     def test_ingest_valid_transactions(self, sample_json_file, db_session_factory, insert_test_users):
         from app.domain.repositories.ingest_repository import TransactionRepository
 
@@ -66,7 +65,6 @@ class TestIngestService:
         assert "Line 1:" in result.errors
 
     def test_ingest_chunks_data(self, temp_data_dir, db_session_factory, insert_test_users):
-
 
         json_file = temp_data_dir / "many_transactions.json"
         records = [
