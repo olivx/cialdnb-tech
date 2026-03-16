@@ -1,0 +1,402 @@
+[
+  {
+    "id": "tx_001",
+    "user_id": "u_001",
+    "amount": 150.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T10:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_002",
+    "user_id": "u_002",
+    "amount": 75.5,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T11:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_003",
+    "user_id": "u_003",
+    "amount": 220.0,
+    "currency": "USD",
+    "timestamp": "2024-01-15T12:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_004",
+    "user_id": "u_001",
+    "amount": 89.99,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T13:20:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_005",
+    "user_id": "u_004",
+    "amount": 450.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-15T14:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_006",
+    "user_id": "u_005",
+    "amount": 120.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T15:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_007",
+    "user_id": "u_006",
+    "amount": 350.0,
+    "currency": "USD",
+    "timestamp": "2024-01-15T16:10:00Z",
+    "status": "failed"
+  },
+  {
+    "id": "tx_008",
+    "user_id": "u_007",
+    "amount": 99.9,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T17:25:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_009",
+    "user_id": "u_008",
+    "amount": 180.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-15T18:40:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_010",
+    "user_id": "u_009",
+    "amount": 275.5,
+    "currency": "EUR",
+    "timestamp": "2024-01-15T19:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_011",
+    "user_id": "u_010",
+    "amount": 50.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T08:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_012",
+    "user_id": "u_011",
+    "amount": 890.0,
+    "currency": "USD",
+    "timestamp": "2024-01-16T09:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_013",
+    "user_id": "u_012",
+    "amount": 125.75,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T10:45:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_014",
+    "user_id": "u_013",
+    "amount": 340.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-16T11:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_015",
+    "user_id": "u_014",
+    "amount": 199.99,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T12:35:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_016",
+    "user_id": "u_015",
+    "amount": 78.3,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T13:50:00Z",
+    "status": "failed"
+  },
+  {
+    "id": "tx_017",
+    "user_id": "u_016",
+    "amount": 560.0,
+    "currency": "USD",
+    "timestamp": "2024-01-16T14:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_018",
+    "user_id": "u_017",
+    "amount": 420.5,
+    "currency": "EUR",
+    "timestamp": "2024-01-16T15:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_019",
+    "user_id": "u_018",
+    "amount": 95.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T16:45:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_020",
+    "user_id": "u_019",
+    "amount": 310.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-16T17:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_021",
+    "user_id": "u_020",
+    "amount": 145.8,
+    "currency": "USD",
+    "timestamp": "2024-01-17T08:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_022",
+    "user_id": "u_021",
+    "amount": 680.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-17T09:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_023",
+    "user_id": "u_022",
+    "amount": 255.5,
+    "currency": "EUR",
+    "timestamp": "2024-01-17T10:40:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_024",
+    "user_id": "u_023",
+    "amount": 89.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-17T11:25:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_025",
+    "user_id": "u_024",
+    "amount": 490.0,
+    "currency": "USD",
+    "timestamp": "2024-01-17T12:55:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_026",
+    "user_id": "u_025",
+    "amount": 165.9,
+    "currency": "BRL",
+    "timestamp": "2024-01-17T13:10:00Z",
+    "status": "failed"
+  },
+  {
+    "id": "tx_027",
+    "user_id": "u_026",
+    "amount": 730.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-17T14:35:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_028",
+    "user_id": "u_027",
+    "amount": 215.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-17T15:50:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_029",
+    "user_id": "u_028",
+    "amount": 125.0,
+    "currency": "USD",
+    "timestamp": "2024-01-17T16:20:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_030",
+    "user_id": "u_029",
+    "amount": 385.75,
+    "currency": "BRL",
+    "timestamp": "2024-01-17T17:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_031",
+    "user_id": "u_030",
+    "amount": 920.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-18T08:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_032",
+    "user_id": "u_001",
+    "amount": 55.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-18T09:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_033",
+    "user_id": "u_005",
+    "amount": 275.0,
+    "currency": "USD",
+    "timestamp": "2024-01-18T10:15:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_034",
+    "user_id": "u_010",
+    "amount": 189.9,
+    "currency": "BRL",
+    "timestamp": "2024-01-18T11:40:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_035",
+    "user_id": "u_015",
+    "amount": 440.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-18T12:25:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_036",
+    "user_id": "u_020",
+    "amount": 99.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-18T13:50:00Z",
+    "status": "failed"
+  },
+  {
+    "id": "tx_037",
+    "user_id": "u_003",
+    "amount": 650.0,
+    "currency": "USD",
+    "timestamp": "2024-01-18T14:10:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_038",
+    "user_id": "u_008",
+    "amount": 320.5,
+    "currency": "BRL",
+    "timestamp": "2024-01-18T15:35:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_039",
+    "user_id": "u_013",
+    "amount": 155.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-18T16:00:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_040",
+    "user_id": "u_018",
+    "amount": 245.75,
+    "currency": "BRL",
+    "timestamp": "2024-01-18T17:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_041",
+    "user_id": "u_022",
+    "amount": 580.0,
+    "currency": "USD",
+    "timestamp": "2024-01-19T08:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_042",
+    "user_id": "u_025",
+    "amount": 195.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-19T09:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_043",
+    "user_id": "u_027",
+    "amount": 410.0,
+    "currency": "EUR",
+    "timestamp": "2024-01-19T10:50:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_044",
+    "user_id": "u_006",
+    "amount": 88.5,
+    "currency": "BRL",
+    "timestamp": "2024-01-19T11:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_045",
+    "user_id": "u_011",
+    "amount": 750.0,
+    "currency": "USD",
+    "timestamp": "2024-01-19T12:40:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_046",
+    "user_id": "u_016",
+    "amount": 225.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-19T13:25:00Z",
+    "status": "failed"
+  },
+  {
+    "id": "tx_047",
+    "user_id": "u_021",
+    "amount": 365.8,
+    "currency": "EUR",
+    "timestamp": "2024-01-19T14:55:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_048",
+    "user_id": "u_024",
+    "amount": 120.0,
+    "currency": "BRL",
+    "timestamp": "2024-01-19T15:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx_049",
+    "user_id": "u_028",
+    "amount": 510.0,
+    "currency": "USD",
+    "timestamp": "2024-01-19T16:10:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "tx_050",
+    "user_id": "u_030",
+    "amount": 299.99,
+    "currency": "BRL",
+    "timestamp": "2024-01-19T17:45:00Z",
+    "status": "completed"
+  }
+]
