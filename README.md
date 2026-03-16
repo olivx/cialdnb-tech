@@ -413,15 +413,5 @@ make clean        # Limpar cache
 
 ---
 
-## Notas Finais
-
-**Tempo gasto**: ~3 horas
-
-**Prioridades seguidas**:
-1.  Código funcional
-2.  Testes com boa cobertura
-3.  Código idiomático Python
-4.  Documentação clara
-
 **Feedback Welcome**: Adoraria discutir decisões técnicas e possíveis melhorias!
 ---
